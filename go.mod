@@ -28,3 +28,5 @@ require (
 	golang.org/x/text v0.15.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
+
+replace golang.org/x/crypto v0.23.0 => patch.socket.dev/gopatch/afa86197-0c43-4109-b421-151b300ec5c9 v0.23.0-socketpatch.1
